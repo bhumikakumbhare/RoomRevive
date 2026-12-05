@@ -1,7 +1,13 @@
 
 import './App.css'
+import Signup from './pages/auth/Signup'
 
 function App() {
+  // Open the Sign Up page when the URL is /signup
+  if (window.location.pathname === '/signup') {
+    return <Signup />
+  }
+
   return (
     <div className="app">
       <nav className="navbar">
@@ -17,8 +23,8 @@ function App() {
         </div>
 
         <div className="nav-actions">
-          <button className="login-btn">Log in</button>
-          <button className="nav-cta">Get started</button>
+          <a href="/login" className="login-btn">Log in</a>
+          <a href="/signup" className="nav-cta">Get started</a>
         </div>
       </nav>
 
@@ -39,9 +45,9 @@ function App() {
             </p>
 
             <div className="hero-buttons">
-              <button className="primary-btn">
+              <a href="/signup" className="primary-btn">
                 ✨ Explore AI Makeover
-              </button>
+              </a>
               <a href="#how-it-works" className="secondary-btn">
                 Discover how it works →
               </a>
@@ -134,7 +140,7 @@ function App() {
           <span className="eyebrow">A FRESH START FOR YOUR SPACE</span>
           <h2>Ready to revive your room?</h2>
           <p>Great design doesn't have to come with a big price tag.</p>
-          <button className="primary-btn">Start your journey →</button>
+          <a href="/signup" className="primary-btn">Start your journey →</a>
         </section>
       </main>
 

@@ -110,7 +110,7 @@ a {
 }
 
 .hero-content h1 span {
-  color: #779879;
+  color: #315b43;
 }
 
 .hero-content > p {
@@ -208,6 +208,7 @@ a {
   font-family: 'Playfair Display', serif;
   font-size: 38px;
   margin: 13px 0;
+  color: #263b2e;
 }
 
 .section-heading p, .bottom-cta p {
